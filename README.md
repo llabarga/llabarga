@@ -7,6 +7,6 @@
 
 🐄 Interested in projects about climate change, biodiversity and conservation.
 
-😊 Here you'll find some projects I've worked during my Bachelor or by my own.
+😊 Here you'll find some projects I'm working on !
 
 
